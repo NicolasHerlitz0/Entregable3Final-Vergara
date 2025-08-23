@@ -7,7 +7,7 @@ function getDatos() {
         .catch(() => {
             console.log('Error al obtener los datos desde la API, se cargan datos por defecto.');
             return fetch("DatosDefault.json").then(r => r.json())})
-        //.finally(() => console.log('Datos obtenidos correctamente.'))
+        //.finally(() => console.log('Datos obtenidos correctamente.'))  // ¿que puedo hacer con este finally como buena práctica?
     }
 
 window.datosListos = getDatos().then(data => {
